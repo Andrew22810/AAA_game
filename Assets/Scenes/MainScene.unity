@@ -366,6 +366,7 @@ GameObject:
   - component: {fileID: 1262564847}
   - component: {fileID: 1262564846}
   - component: {fileID: 1262564848}
+  - component: {fileID: 1262564849}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -416,6 +417,22 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   maxHealth: 30
+--- !u!114 &1262564849
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1262564845}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4297fc1b2151fe448b123075f03aa74, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  target: {fileID: 1827404339}
+  damage: 5
+  attackInterval: 1
+  attackRange: 1
 --- !u!1 &1352648582
 GameObject:
   m_ObjectHideFlags: 0
@@ -603,6 +620,7 @@ GameObject:
   - component: {fileID: 1827404337}
   - component: {fileID: 1827404336}
   - component: {fileID: 1827404339}
+  - component: {fileID: 1827404340}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -715,6 +733,21 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   maxHealth: 100
+--- !u!114 &1827404340
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1827404334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29608bb9ef2d3a545a3f21a953cf1f6a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  damage: 10
+  attackInterval: 1
+  attackRange: 3
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
