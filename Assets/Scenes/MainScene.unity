@@ -457,6 +457,7 @@ GameObject:
   - component: {fileID: 1827404339}
   - component: {fileID: 1827404340}
   - component: {fileID: 1827404341}
+  - component: {fileID: 1827404342}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -584,7 +585,7 @@ MonoBehaviour:
   damage: 10
   attackInterval: 1
   attackRange: 3
-  experienceReward: 10
+  experienceReward: 25
 --- !u!114 &1827404341
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -595,6 +596,18 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 69a1ce9f89ef4f2408ae7dc2678584d1, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+--- !u!114 &1827404342
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1827404334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f09f18f30454c34a9ae4b19927abe65, type: 3}
   m_Name:
   m_EditorClassIdentifier:
 --- !u!1 &2050838436
