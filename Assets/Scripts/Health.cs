@@ -39,7 +39,10 @@ public class Health : MonoBehaviour
         }
     }
 
-    public void IncreaseMaxHealth(float maxHealthIncrease, float currentHealthRestore)
+    public void IncreaseMaxHealth(
+        float maxHealthIncrease,
+        float currentHealthRestore
+    )
     {
         if (IsDead || maxHealthIncrease <= 0f || currentHealthRestore <= 0f)
         {

@@ -91,8 +91,10 @@ public class UpgradeSystem : MonoBehaviour
         GUILayout.Label($"Уровень {_pendingLevels.Peek()} достигнут!");
         GUILayout.Label("Выберите одно улучшение:");
 
-        if (GUILayout.Button(
-            "Здоровье +10, восстановление +20", buttonStyle))
+       if (GUILayout.Button(
+            "Здоровье +10, восстановление +20",
+            buttonStyle
+        ))
         {
             _health.IncreaseMaxHealth(
                 MaxHealthIncrease,
@@ -112,7 +114,9 @@ public class UpgradeSystem : MonoBehaviour
         GUILayout.Space(10f);
 
         if (GUILayout.Button(
-            "Скорость атаки + (интервал -0.15 сек.)", buttonStyle))
+            "Скорость атаки + (интервал -0.15 сек.)",
+            buttonStyle
+        ))
         {
             _playerAttack.ReduceAttackInterval(AttackIntervalReduction);
             CompleteUpgrade();
@@ -124,7 +128,7 @@ public class UpgradeSystem : MonoBehaviour
         {
             _experience.IncreaseExperienceMultiplier(
                 ExperienceMultiplierIncrease
-            );
+             );
             CompleteUpgrade();
         }
 
