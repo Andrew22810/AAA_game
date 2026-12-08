@@ -1,6 +1,6 @@
-
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public enum GameState
 {
@@ -118,7 +118,7 @@ public class GameManager : MonoBehaviour
         }
 
         const float panelWidth = 250f;
-        const float panelHeight = 100f;
+        const float panelHeight = 150f;
 
         Rect panelRect = new Rect(
             (Screen.width - panelWidth) / 2f,
@@ -143,6 +143,11 @@ public class GameManager : MonoBehaviour
         {
             GUILayout.Label("ИГРА ОКОНЧЕНА");
             GUILayout.Label("Ваш персонаж погиб.");
+            if (GUILayout.Button("В главное меню"))
+            {
+                Time.timeScale = 1f;
+                SceneManager.LoadScene("MainMenu");
+            }
         }
         else if (CurrentState == GameState.Victory)
         {
@@ -153,6 +158,12 @@ public class GameManager : MonoBehaviour
             GUILayout.Label(
                 $"Вы продержались {minutes:00}:{seconds:00}!"
             );
+
+            if (GUILayout.Button("В главное меню"))
+            {
+                Time.timeScale = 1f;
+                SceneManager.LoadScene("MainMenu");
+            }
         }
 
         GUILayout.EndArea();
