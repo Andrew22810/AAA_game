@@ -1,6 +1,6 @@
 using UnityEngine;
 
-[RequireComponent(typeof(Health))]
+[RequireComponent(typeof(Health), typeof(Experience))]
 public class PlayerAttack : MonoBehaviour
 {
     [SerializeField, Min(0f)]
@@ -12,12 +12,17 @@ public class PlayerAttack : MonoBehaviour
     [SerializeField, Min(0f)]
     private float attackRange = 3f;
 
+    [SerializeField, Min(0)]
+    private int experienceReward = 10;
+
     private Health _health;
+    private Experience _experience;
     private float _attackTimer;
 
     private void Awake()
     {
         _health = GetComponent<Health>();
+        _experience = GetComponent<Experience>();
     }
 
     private void Update()
@@ -53,6 +58,7 @@ public class PlayerAttack : MonoBehaviour
 
         if (targetHealth.IsDead)
         {
+            _experience.AddExperience(experienceReward);
             Destroy(target.gameObject);
         }
     }
