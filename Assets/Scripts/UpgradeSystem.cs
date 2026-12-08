@@ -10,19 +10,25 @@ public class UpgradeSystem : MonoBehaviour
     private const float AttackIntervalReduction = 0.15f;
     private const float ExperienceMultiplierIncrease = 0.1f;
 
+    [SerializeField]
+    private GameManager gameManager;
+
     private Experience _experience;
     private Health _health;
     private PlayerAttack _playerAttack;
 
     private readonly Queue<int> _pendingLevels = new Queue<int>();
 
-    private float _previousTimeScale = 1f;
-
     private void Awake()
     {
         _experience = GetComponent<Experience>();
         _health = GetComponent<Health>();
         _playerAttack = GetComponent<PlayerAttack>();
+
+        if (gameManager == null)
+        {
+            Debug.LogError("UpgradeSystem: GameManager is not assigned.");
+        }
     }
 
     private void OnEnable()
@@ -36,20 +42,24 @@ public class UpgradeSystem : MonoBehaviour
 
         if (_pendingLevels.Count > 0)
         {
-            Time.timeScale = _previousTimeScale;
             _pendingLevels.Clear();
+
+            if (gameManager != null)
+            {
+                gameManager.CompleteLevelUp();
+            }
         }
     }
 
     private void HandleLevelUp(int level)
     {
-        if (_pendingLevels.Count == 0)
+        if (gameManager == null)
         {
-            _previousTimeScale = Time.timeScale;
+            return;
         }
 
         _pendingLevels.Enqueue(level);
-        Time.timeScale = 0f;
+        gameManager.BeginLevelUp();
     }
 
     private void OnGUI()
@@ -127,7 +137,7 @@ public class UpgradeSystem : MonoBehaviour
 
         if (_pendingLevels.Count == 0)
         {
-            Time.timeScale = _previousTimeScale;
+            gameManager.CompleteLevelUp();
         }
     }
 }

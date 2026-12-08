@@ -3,31 +3,34 @@ using UnityEngine;
 [RequireComponent(typeof(Health), typeof(Experience), typeof(PlayerAttack))]
 public class HUDController : MonoBehaviour
 {
+    [SerializeField]
+    private GameManager gameManager;
+
     private Health _health;
     private Experience _experience;
     private PlayerAttack _playerAttack;
-
-    private float _survivalTime;
 
     private void Awake()
     {
         _health = GetComponent<Health>();
         _experience = GetComponent<Experience>();
         _playerAttack = GetComponent<PlayerAttack>();
-    }
 
-    private void Update()
-    {
-        if (!_health.IsDead)
+        if (gameManager == null)
         {
-            _survivalTime += Time.deltaTime;
+            Debug.LogError("HUDController: GameManager is not assigned.");
         }
     }
 
     private void OnGUI()
     {
-        int minutes = (int)(_survivalTime / 60f);
-        int seconds = (int)(_survivalTime % 60f);
+        if (gameManager == null)
+        {
+            return;
+        }
+
+        int minutes = (int)(gameManager.SurvivalTime / 60f);
+        int seconds = (int)(gameManager.SurvivalTime % 60f);
 
         Rect panelRect = new Rect(15f, 15f, 200f, 145f);
 
