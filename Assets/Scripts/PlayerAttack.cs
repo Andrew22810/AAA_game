@@ -99,4 +99,24 @@ public class PlayerAttack : MonoBehaviour
 
         return nearestEnemy;
     }
+
+    public void IncreaseDamage(float amount)
+    {
+        if (amount <= 0f)
+        {
+            return;
+        }
+
+        damage += amount;
+    }
+
+    public void ReduceAttackInterval(float amount)
+    {
+        if (amount <= 0f)
+        {
+            return;
+        }
+
+        attackInterval = Mathf.Max(0.1f, attackInterval - amount);
+    }
 }
