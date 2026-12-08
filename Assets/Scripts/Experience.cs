@@ -34,8 +34,7 @@ public class Experience : MonoBehaviour
         while (CurrentExperience >= _experienceForNextLevel)
         {
             CurrentLevel++;
-            _experienceForNextLevel += ExperienceIncreasePerLevel;
-
+            _experienceForNextLevel += ExperienceIncreasePerLevel * (CurrentLevel + 1);
             LevelUp?.Invoke(CurrentLevel);
         }
 
