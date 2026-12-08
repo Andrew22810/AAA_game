@@ -50,4 +50,9 @@ public class EnemyAttack : MonoBehaviour
         target.TakeDamage(damage);
         _attackTimer = attackInterval;
     }
+
+    public void SetTarget(Health newTarget)
+    {
+        target = newTarget;
+    }
 }

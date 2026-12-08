@@ -19,4 +19,9 @@ public class EnemyMovement : MonoBehaviour
 
         transform.position += (Vector3)(direction * moveSpeed * Time.deltaTime);
     }
+
+    public void SetTarget(Transform newTarget)
+    {
+        target = newTarget;
+    }
 }
