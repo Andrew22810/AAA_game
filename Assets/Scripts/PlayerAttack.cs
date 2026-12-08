@@ -17,6 +17,10 @@ public class PlayerAttack : MonoBehaviour
 
     private Health _health;
     private Experience _experience;
+
+    public int KillCount { get; private set; }
+    public float Damage => damage;
+
     private float _attackTimer;
 
     private void Awake()
@@ -58,6 +62,7 @@ public class PlayerAttack : MonoBehaviour
 
         if (targetHealth.IsDead)
         {
+            KillCount++;
             _experience.AddExperience(experienceReward);
             Destroy(target.gameObject);
         }

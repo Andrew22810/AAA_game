@@ -39,15 +39,18 @@ public class Health : MonoBehaviour
         }
     }
 
-    public void IncreaseMaxHealth(float amount)
+    public void IncreaseMaxHealth(float maxHealthIncrease, float currentHealthRestore)
     {
-        if (IsDead || amount <= 0f)
+        if (IsDead || maxHealthIncrease <= 0f || currentHealthRestore <= 0f)
         {
             return;
         }
 
-        maxHealth += amount;
-        CurrentHealth += amount;
+        maxHealth += maxHealthIncrease;
+        CurrentHealth = Mathf.Min(
+            maxHealth,
+            CurrentHealth + currentHealthRestore
+        );
     }
 
     private void Die()
