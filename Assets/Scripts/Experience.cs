@@ -10,6 +10,8 @@ public class Experience : MonoBehaviour
 
     public int CurrentLevel { get; private set; } = 1;
 
+    public float ExperienceMultiplier { get; private set; } = 1f;
+
     public int ExperienceToNextLevel =>
         Mathf.Max(0, _experienceForNextLevel - CurrentExperience);
 
@@ -26,7 +28,8 @@ public class Experience : MonoBehaviour
             return;
         }
 
-        CurrentExperience += amount;
+        int modifiedAmount = Mathf.RoundToInt(amount * ExperienceMultiplier);
+        CurrentExperience += modifiedAmount;
 
         while (CurrentExperience >= _experienceForNextLevel)
         {
@@ -37,5 +40,15 @@ public class Experience : MonoBehaviour
         }
 
         ExperienceChanged?.Invoke(CurrentExperience);
+    }
+
+    public void IncreaseExperienceMultiplier(float percentage)
+    {
+        if (percentage <= 0f)
+        {
+            return;
+        }
+
+        ExperienceMultiplier *= 1f + percentage;
     }
 }

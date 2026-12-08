@@ -4,9 +4,11 @@ using UnityEngine;
 [RequireComponent(typeof(Experience), typeof(Health), typeof(PlayerAttack))]
 public class UpgradeSystem : MonoBehaviour
 {
-    private const float HealthIncrease = 20f;
+    private const float MaxHealthIncrease = 10f;
+    private const float CurrentHealthRestore = 20f;
     private const float DamageIncrease = 2f;
     private const float AttackIntervalReduction = 0.15f;
+    private const float ExperienceMultiplierIncrease = 0.1f;
 
     private Experience _experience;
     private Health _health;
@@ -57,8 +59,8 @@ public class UpgradeSystem : MonoBehaviour
             return;
         }
 
-        const float panelWidth = 360f;
-        const float panelHeight = 220f;
+        const float panelWidth = 400f;
+        const float panelHeight = 300f;
 
         Rect panelRect = new Rect(
             (Screen.width - panelWidth) / 2f,
@@ -68,25 +70,51 @@ public class UpgradeSystem : MonoBehaviour
         );
 
         GUILayout.BeginArea(panelRect, GUI.skin.box);
+        GUILayout.Space(10f);
+
+        GUIStyle buttonStyle = new GUIStyle(GUI.skin.button)
+        {
+            fixedHeight = 42f,
+            wordWrap = true
+        };
 
         GUILayout.Label($"Уровень {_pendingLevels.Peek()} достигнут!");
         GUILayout.Label("Выберите одно улучшение:");
 
-        if (GUILayout.Button("Здоровье +20"))
+        if (GUILayout.Button(
+            "Здоровье +10, восстановление +20", buttonStyle))
         {
-            _health.IncreaseMaxHealth(HealthIncrease);
+            _health.IncreaseMaxHealth(
+                MaxHealthIncrease,
+                CurrentHealthRestore
+            );
             CompleteUpgrade();
         }
 
-        if (GUILayout.Button("Урон +2"))
+        GUILayout.Space(10f);
+
+        if (GUILayout.Button("Урон +2", buttonStyle))
         {
             _playerAttack.IncreaseDamage(DamageIncrease);
             CompleteUpgrade();
         }
 
-        if (GUILayout.Button("Скорость атаки + (интервал -0.15 сек.)"))
+        GUILayout.Space(10f);
+
+        if (GUILayout.Button(
+            "Скорость атаки + (интервал -0.15 сек.)", buttonStyle))
         {
             _playerAttack.ReduceAttackInterval(AttackIntervalReduction);
+            CompleteUpgrade();
+        }
+
+        GUILayout.Space(10f);
+
+        if (GUILayout.Button("Множитель опыта +10%", buttonStyle))
+        {
+            _experience.IncreaseExperienceMultiplier(
+                ExperienceMultiplierIncrease
+            );
             CompleteUpgrade();
         }
 
