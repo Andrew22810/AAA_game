@@ -29,10 +29,25 @@ public class PlayerController : MonoBehaviour
         float horizontal = 0f;
         float vertical = 0f;
 
-        if (Keyboard.current.aKey.isPressed) horizontal -= 1f;
-        if (Keyboard.current.dKey.isPressed) horizontal += 1f;
-        if (Keyboard.current.sKey.isPressed) vertical -= 1f;
-        if (Keyboard.current.wKey.isPressed) vertical += 1f;
+        if (Keyboard.current.aKey.isPressed)
+        {
+            horizontal -= 1f;
+        }
+
+        if (Keyboard.current.dKey.isPressed)
+        {
+            horizontal += 1f;
+        }
+
+        if (Keyboard.current.sKey.isPressed)
+        {
+            vertical -= 1f;
+        }
+
+        if (Keyboard.current.wKey.isPressed)
+        {
+            vertical += 1f;
+        }
 
         _movementInput = new Vector2(horizontal, vertical).normalized;
     }

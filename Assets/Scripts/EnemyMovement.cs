@@ -15,7 +15,9 @@ public class EnemyMovement : MonoBehaviour
             return;
         }
 
-        Vector2 direction = ((Vector2)target.position - (Vector2)transform.position).normalized;
+        Vector2 direction = (
+            (Vector2)target.position - (Vector2)transform.position
+        ).normalized;
 
         transform.position += (Vector3)(direction * moveSpeed * Time.deltaTime);
     }
