@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -19,6 +20,8 @@ public class GameManager : MonoBehaviour
     [SerializeField, Min(1f)]
     private float victoryTime = 300f;
 
+    private PlayerAttack _playerAttack;
+
     public GameState CurrentState { get; private set; } =
         GameState.Playing;
 
@@ -32,6 +35,15 @@ public class GameManager : MonoBehaviour
         {
             Debug.LogError("GameManager: Player Health is not assigned.");
             return;
+        }
+
+        _playerAttack = playerHealth.GetComponent<PlayerAttack>();
+
+        if (_playerAttack == null)
+        {
+            Debug.LogError(
+                "GameManager: PlayerAttack component is not found on Player."
+            );
         }
 
         playerHealth.Died += HandlePlayerDied;
@@ -117,8 +129,12 @@ public class GameManager : MonoBehaviour
             return;
         }
 
-        const float panelWidth = 250f;
-        const float panelHeight = 150f;
+        float panelWidth = 240f;
+        float panelHeight = CurrentState == GameState.Paused
+            ? 115f
+            : CurrentState == GameState.GameOver
+                ? 165f
+                : 180f;
 
         Rect panelRect = new Rect(
             (Screen.width - panelWidth) / 2f,
@@ -128,11 +144,13 @@ public class GameManager : MonoBehaviour
         );
 
         GUILayout.BeginArea(panelRect, GUI.skin.box);
-        GUILayout.Space(20f);
+        GUILayout.Space(12f);
 
         if (CurrentState == GameState.Paused)
         {
             GUILayout.Label("ПАУЗА");
+
+            GUILayout.Space(12f);
 
             if (GUILayout.Button("Продолжить"))
             {
@@ -141,31 +159,50 @@ public class GameManager : MonoBehaviour
         }
         else if (CurrentState == GameState.GameOver)
         {
-            GUILayout.Label("ИГРА ОКОНЧЕНА");
-            GUILayout.Label("Ваш персонаж погиб.");
-            if (GUILayout.Button("В главное меню"))
-            {
-                Time.timeScale = 1f;
-                SceneManager.LoadScene("MainMenu");
-            }
+            DrawFinalResult(
+                "ИГРА ОКОНЧЕНА",
+                "Ваш персонаж погиб."
+            );
         }
         else if (CurrentState == GameState.Victory)
         {
-            GUILayout.Label("ПОБЕДА!");
             int minutes = (int)(SurvivalTime / 60f);
             int seconds = (int)(SurvivalTime % 60f);
 
-            GUILayout.Label(
+            DrawFinalResult(
+                "ПОБЕДА!",
                 $"Вы продержались {minutes:00}:{seconds:00}!"
             );
-
-            if (GUILayout.Button("В главное меню"))
-            {
-                Time.timeScale = 1f;
-                SceneManager.LoadScene("MainMenu");
-            }
         }
 
         GUILayout.EndArea();
+    }
+
+    private void DrawFinalResult(string title, string description)
+    {
+        GUILayout.Label(title);
+
+        GUILayout.Space(10f);
+
+        GUILayout.Label(description);
+
+        GUILayout.Space(10f);
+
+        GUILayout.Label($"Убийства: {GetKillCount()}");
+
+        GUILayout.Space(15f);
+
+        if (GUILayout.Button("В главное меню"))
+        {
+            Time.timeScale = 1f;
+            SceneManager.LoadScene("MainMenu");
+        }
+    }
+
+    private int GetKillCount()
+    {
+        return _playerAttack != null
+            ? _playerAttack.KillCount
+            : 0;
     }
 }

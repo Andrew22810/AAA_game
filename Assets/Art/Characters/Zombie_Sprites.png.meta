@@ -566,9 +566,9 @@ TextureImporter:
       name: Zombie_Sprites_13
       rect:
         serializedVersion: 2
-        x: 190
+        x: 207
         y: 0
-        width: 190
+        width: 173
         height: 256
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
