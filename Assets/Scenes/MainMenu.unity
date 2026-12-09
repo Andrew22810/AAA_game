@@ -762,7 +762,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 165015041}
-        m_TargetAssemblyTypeName: MainMenuController, Assembly-CSharp
+        m_TargetAssemblyTypeName: MainMenuController, AAA.Survivor
         m_MethodName: ExitGame
         m_Mode: 1
         m_Arguments:
