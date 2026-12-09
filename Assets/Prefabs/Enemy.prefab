@@ -198,4 +198,26 @@ MonoBehaviour:
   - {fileID: 4902071078566807346, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
   - {fileID: -2162371937068690869, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
   - {fileID: 5749359252591703754, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  biteUpSprites:
+  - {fileID: -3690110494470897213, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
+  - {fileID: -167625581186629022, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
+  - {fileID: -8507469397049617963, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
+  - {fileID: 6590366235863824508, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
+  biteRightSprites:
+  - {fileID: -209472360387189960, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
+  - {fileID: -7065652348817144458, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
+  - {fileID: -2781265133603894957, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
+  - {fileID: 7291892552213938451, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
+  biteDownSprites:
+  - {fileID: -673639046147738375, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
+  - {fileID: 3950175190468813458, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
+  - {fileID: 19461830973027236, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
+  - {fileID: -7545145038025117388, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
+  biteLeftSprites:
+  - {fileID: -7739938457738893620, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
+  - {fileID: -8764613020324836806, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
+  - {fileID: -2234693932804930078, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
+  - {fileID: -312474388730713700, guid: d99c5d081294a3242a3fe08ad600d585, type: 3}
   attackDisplayDuration: 0.25
+  biteFrameDuration: 0.1
+  biteImpactFrame: 2

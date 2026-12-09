@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -21,6 +20,14 @@ public class GameManager : MonoBehaviour
     private float victoryTime = 300f;
 
     private PlayerAttack _playerAttack;
+
+    [SerializeField, Min(0.01f)]
+    private float damageFlashDuration = 0.25f;
+
+    [SerializeField, Range(0f, 1f)]
+    private float damageFlashAlpha = 0.3f;
+
+    private float _damageFlashTimer;
 
     public GameState CurrentState { get; private set; } =
         GameState.Playing;
@@ -61,6 +68,12 @@ public class GameManager : MonoBehaviour
 
     private void Update()
     {
+        if (_damageFlashTimer > 0f &&
+            CurrentState == GameState.Playing)
+        {
+            _damageFlashTimer -= Time.unscaledDeltaTime;
+        }
+
         if (Keyboard.current != null &&
             Keyboard.current.escapeKey.wasPressedThisFrame)
         {
@@ -121,8 +134,37 @@ public class GameManager : MonoBehaviour
         Debug.Log($"Game state changed: {CurrentState}");
     }
 
+    public void ShowDamageFlash()
+    {
+        if (CurrentState != GameState.Playing)
+        {
+            return;
+        }
+
+        _damageFlashTimer = damageFlashDuration;
+    }
+
     private void OnGUI()
     {
+
+        if (CurrentState == GameState.Playing &&
+            _damageFlashTimer > 0f)
+        {
+            float alpha = damageFlashAlpha *
+                (_damageFlashTimer / damageFlashDuration);
+
+            Color previousColor = GUI.color;
+
+            GUI.color = new Color(1f, 0f, 0f, alpha);
+
+            GUI.DrawTexture(
+                new Rect(0f, 0f, Screen.width, Screen.height),
+                Texture2D.whiteTexture
+            );
+
+            GUI.color = previousColor;
+        }
+
         if (CurrentState == GameState.Playing ||
             CurrentState == GameState.LevelUp)
         {

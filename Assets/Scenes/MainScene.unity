@@ -521,7 +521,29 @@ MonoBehaviour:
   - {fileID: -4711316344719549491, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
   - {fileID: 1080612346719184165, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
   - {fileID: 2107446973047385898, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  biteUpSprites:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  biteRightSprites:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  biteDownSprites:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  biteLeftSprites:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   attackDisplayDuration: 0.25
+  biteFrameDuration: 0.1
+  biteImpactFrame: 2
 --- !u!1 &1827404334
 GameObject:
   m_ObjectHideFlags: 0
