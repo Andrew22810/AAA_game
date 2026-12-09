@@ -18,14 +18,17 @@ public class PlayerAttack : MonoBehaviour
     [SerializeField, Min(0f)]
     private float enemyDeathDisplayDuration = 0.5f;
 
+    [SerializeField]
+    private BulletProjectile bulletPrefab;
+
     private Health _health;
     private Experience _experience;
     private CharacterVisualAnimation _visualAnimation;
 
+    private float _attackTimer;
+
     public int KillCount { get; private set; }
     public float Damage => damage;
-
-    private float _attackTimer;
 
     private void Awake()
     {
@@ -63,30 +66,47 @@ public class PlayerAttack : MonoBehaviour
             return;
         }
 
+        if (bulletPrefab == null)
+        {
+            Debug.LogError(
+                "PlayerAttack: Bullet Prefab не назначен в Inspector.",
+                this
+            );
+
+            _attackTimer = attackInterval;
+            return;
+        }
+
         Vector2 attackDirection =
-            (Vector2)target.transform.position - (Vector2)transform.position;
+            (Vector2)target.transform.position -
+            (Vector2)transform.position;
 
         if (_visualAnimation != null)
         {
             _visualAnimation.PlayAttack(attackDirection);
         }
 
-        targetHealth.TakeDamage(damage);
+        Vector3 spawnPosition =
+            transform.position +
+            (Vector3)(attackDirection.normalized * 0.3f);
+
+        BulletProjectile bullet = Instantiate(
+            bulletPrefab,
+            spawnPosition,
+            Quaternion.identity
+        );
+
+        bullet.Initialize(targetHealth, damage, this);
+
         _attackTimer = attackInterval;
-
-        if (targetHealth.IsDead)
-        {
-            KillCount++;
-            _experience.AddExperience(experienceReward);
-
-            Destroy(target.gameObject, enemyDeathDisplayDuration);
-        }
     }
 
     private EnemyMovement FindNearestEnemy()
     {
         EnemyMovement[] enemies =
-            FindObjectsByType<EnemyMovement>(FindObjectsSortMode.None);
+            FindObjectsByType<EnemyMovement>(
+                FindObjectsSortMode.None
+            );
 
         EnemyMovement nearestEnemy = null;
         float nearestDistance = attackRange;
@@ -120,6 +140,23 @@ public class PlayerAttack : MonoBehaviour
         return nearestEnemy;
     }
 
+    public void RegisterKill(Health targetHealth)
+    {
+        if (targetHealth == null || !targetHealth.IsDead)
+        {
+            return;
+        }
+
+        KillCount++;
+
+        _experience.AddExperience(experienceReward);
+
+        Destroy(
+            targetHealth.gameObject,
+            enemyDeathDisplayDuration
+        );
+    }
+
     public void IncreaseDamage(float amount)
     {
         if (amount <= 0f)
@@ -137,6 +174,9 @@ public class PlayerAttack : MonoBehaviour
             return;
         }
 
-        attackInterval = Mathf.Max(0.1f, attackInterval - amount);
+        attackInterval = Mathf.Max(
+            0.1f,
+            attackInterval - amount
+        );
     }
 }

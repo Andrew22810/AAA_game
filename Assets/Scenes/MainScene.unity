@@ -668,6 +668,7 @@ MonoBehaviour:
   attackRange: 3
   experienceReward: 15
   enemyDeathDisplayDuration: 1.5
+  bulletPrefab: {fileID: 3369162551303879695, guid: 81ae556ed0fd73f47a13de66d2f78006, type: 3}
 --- !u!114 &1827404341
 MonoBehaviour:
   m_ObjectHideFlags: 0
