@@ -411,6 +411,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1352648583}
   - component: {fileID: 1352648584}
+  - component: {fileID: 1352648585}
   m_Layer: 0
   m_Name: Visual
   m_TagString: Untagged
@@ -477,8 +478,8 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 0, g: 0, b: 0, a: 1}
+  m_Sprite: {fileID: 4399008195704707609, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -488,6 +489,39 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1352648585
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1352648582}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cf8d28eda877be43aba485ccda1e7e3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  idleSprites:
+  - {fileID: -2345307704835124908, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  - {fileID: 4399008195704707609, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  - {fileID: -5943924754986098998, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  - {fileID: -502484586690783584, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  walkSprites:
+  - {fileID: 562261012806767785, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  - {fileID: 6099912403173669501, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  - {fileID: -1935070517782338764, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  - {fileID: -879260278983139727, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  attackSprites:
+  - {fileID: 3001291501434763119, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  - {fileID: 3536253470492573583, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  - {fileID: -1633368249664566778, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  - {fileID: -20486780216568721, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  deathSprites:
+  - {fileID: -1665402463294318278, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  - {fileID: -4711316344719549491, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  - {fileID: 1080612346719184165, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  - {fileID: 2107446973047385898, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  attackDisplayDuration: 0.25
 --- !u!1 &1827404334
 GameObject:
   m_ObjectHideFlags: 0
@@ -633,6 +667,7 @@ MonoBehaviour:
   attackInterval: 1
   attackRange: 3
   experienceReward: 15
+  enemyDeathDisplayDuration: 1.5
 --- !u!114 &1827404341
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -727,6 +762,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 453703759959918619, guid: dc482112966b20e44a184796a985b896, type: 3}
+      propertyPath: m_Sprite
+      value:
+      objectReference: {fileID: 6344021546031627291, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+    - target: {fileID: 453703759959918619, guid: dc482112966b20e44a184796a985b896, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 453703759959918619, guid: dc482112966b20e44a184796a985b896, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 453703759959918619, guid: dc482112966b20e44a184796a985b896, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1970619172003285431, guid: dc482112966b20e44a184796a985b896, type: 3}
       propertyPath: m_Name
       value: Enemy

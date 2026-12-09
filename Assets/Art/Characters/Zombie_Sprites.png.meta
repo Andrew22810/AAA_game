@@ -1,0 +1,665 @@
+fileFormatVersion: 2
+guid: fc0e2574e7517ed4e9219059a4fe1eb6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4346688018490105336
+    second: Zombie_Sprites_0
+  - first:
+      213: 6344021546031627291
+    second: Zombie_Sprites_1
+  - first:
+      213: 4710965897951622760
+    second: Zombie_Sprites_2
+  - first:
+      213: -1523040524195882382
+    second: Zombie_Sprites_3
+  - first:
+      213: -995871349524559473
+    second: Zombie_Sprites_4
+  - first:
+      213: 5783587065766055120
+    second: Zombie_Sprites_5
+  - first:
+      213: -3280694739591820952
+    second: Zombie_Sprites_6
+  - first:
+      213: -7820991621646373841
+    second: Zombie_Sprites_7
+  - first:
+      213: 363448835147152490
+    second: Zombie_Sprites_8
+  - first:
+      213: 9060772195879733043
+    second: Zombie_Sprites_9
+  - first:
+      213: 5057760338662542516
+    second: Zombie_Sprites_10
+  - first:
+      213: -4990365956898851714
+    second: Zombie_Sprites_11
+  - first:
+      213: -1671295749185187258
+    second: Zombie_Sprites_12
+  - first:
+      213: 4902071078566807346
+    second: Zombie_Sprites_13
+  - first:
+      213: -2162371937068690869
+    second: Zombie_Sprites_14
+  - first:
+      213: 5749359252591703754
+    second: Zombie_Sprites_15
+  - first:
+      213: -5287192535205557607
+    second: Zombie_Sprites_16
+  - first:
+      213: -3664263129412160460
+    second: Zombie_Sprites_17
+  - first:
+      213: 1531536689441424523
+    second: Zombie_Sprites_18
+  - first:
+      213: -387560759204032871
+    second: Zombie_Sprites_19
+  - first:
+      213: 6160141725724127291
+    second: Zombie_Sprites_20
+  - first:
+      213: 9167331784431898371
+    second: Zombie_Sprites_21
+  - first:
+      213: 943410538056405528
+    second: Zombie_Sprites_22
+  - first:
+      213: 7398997820738681617
+    second: Zombie_Sprites_23
+  - first:
+      213: -7253171130949906481
+    second: Zombie_Sprites_24
+  - first:
+      213: -3964682375539888150
+    second: Zombie_Sprites_25
+  - first:
+      213: 1029354936894689159
+    second: Zombie_Sprites_26
+  - first:
+      213: -2818942047141573639
+    second: Zombie_Sprites_27
+  - first:
+      213: 534597908051623615
+    second: Zombie_Sprites_28
+  - first:
+      213: 5983869105302906871
+    second: Zombie_Sprites_29
+  - first:
+      213: -4648888533151956046
+    second: Zombie_Sprites_30
+  - first:
+      213: 6798739857115839044
+    second: Zombie_Sprites_31
+  - first:
+      213: -2475287000547307323
+    second: Zombie_Sprites_32
+  - first:
+      213: 3142037131760427393
+    second: Zombie_Sprites_33
+  - first:
+      213: -5371699535819859545
+    second: Zombie_Sprites_34
+  - first:
+      213: 846589350767372282
+    second: Zombie_Sprites_35
+  - first:
+      213: 8003670930815001978
+    second: Zombie_Sprites_36
+  - first:
+      213: 488296532293992406
+    second: Zombie_Sprites_37
+  - first:
+      213: -3949964637403650535
+    second: Zombie_Sprites_38
+  - first:
+      213: -2234825667158151835
+    second: Zombie_Sprites_39
+  - first:
+      213: -1933548251190371246
+    second: Zombie_Sprites_40
+  - first:
+      213: 6874017396527978961
+    second: Zombie_Sprites_41
+  - first:
+      213: -2375360364876244031
+    second: Zombie_Sprites_42
+  - first:
+      213: 4353918850034822147
+    second: Zombie_Sprites_43
+  - first:
+      213: 8444686613006432057
+    second: Zombie_Sprites_44
+  - first:
+      213: 878317473486730634
+    second: Zombie_Sprites_45
+  - first:
+      213: 8212236035314796612
+    second: Zombie_Sprites_46
+  - first:
+      213: 3844914744112145508
+    second: Zombie_Sprites_47
+  - first:
+      213: -9034922340368104876
+    second: Zombie_Sprites_48
+  - first:
+      213: -8758359235388184707
+    second: Zombie_Sprites_49
+  - first:
+      213: -5367459434493822710
+    second: Zombie_Sprites_50
+  - first:
+      213: -9112198979719183799
+    second: Zombie_Sprites_51
+  - first:
+      213: -3879213810633320560
+    second: Zombie_Sprites_52
+  - first:
+      213: -5378192673670084879
+    second: Zombie_Sprites_53
+  - first:
+      213: -8453748570800987182
+    second: Zombie_Sprites_54
+  - first:
+      213: 90526022552972008
+    second: Zombie_Sprites_55
+  - first:
+      213: 3955834680657131136
+    second: Zombie_Sprites_56
+  - first:
+      213: -7170012913923530130
+    second: Zombie_Sprites_57
+  - first:
+      213: -1118082703371065324
+    second: Zombie_Sprites_58
+  - first:
+      213: 2619008271116835656
+    second: Zombie_Sprites_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Zombie_Sprites_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8026374e6467da3c0800000000000000
+      internalID: -4346688018490105336
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Sprites_1
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 768
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1cb3aaebfd7a0850800000000000000
+      internalID: 6344021546031627291
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Sprites_2
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 768
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866b2604686b06140800000000000000
+      internalID: 4710965897951622760
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Sprites_3
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 768
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a97c076b21ddae0800000000000000
+      internalID: -1523040524195882382
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Sprites_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f898991b844fd22f0800000000000000
+      internalID: -995871349524559473
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Sprites_5
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 512
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc87862bcd634050800000000000000
+      internalID: 5783587065766055120
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Sprites_6
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 512
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86903262481a872d0800000000000000
+      internalID: -3280694739591820952
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Sprites_7
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 512
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c2678be81467390800000000000000
+      internalID: -7820991621646373841
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Sprites_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cb9f83aca3b0500800000000000000
+      internalID: 363448835147152490
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Sprites_9
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 256
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337c52e5e445ebd70800000000000000
+      internalID: 9060772195879733043
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Sprites_10
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 256
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc4a091b36c03640800000000000000
+      internalID: 5057760338662542516
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Sprites_11
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 256
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7477df2a98aebab0800000000000000
+      internalID: -4990365956898851714
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Sprites_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642523bfe5d5ec8e0800000000000000
+      internalID: -1671295749185187258
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Sprites_13
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 0
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237c0b57ca7a70440800000000000000
+      internalID: 4902071078566807346
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Sprites_14
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 0
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b425fb21e26bdf1e0800000000000000
+      internalID: -2162371937068690869
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zombie_Sprites_15
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 0
+        width: 190
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac675d067c3d9cf40800000000000000
+      internalID: 5749359252591703754
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData:
+    physicsShape: []
+    bones: []
+    spriteID: 00727a574d3bcd24da4374b2f9b5d0ec
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Zombie_Sprites_0: -4346688018490105336
+      Zombie_Sprites_1: 6344021546031627291
+      Zombie_Sprites_10: 5057760338662542516
+      Zombie_Sprites_11: -4990365956898851714
+      Zombie_Sprites_12: -1671295749185187258
+      Zombie_Sprites_13: 4902071078566807346
+      Zombie_Sprites_14: -2162371937068690869
+      Zombie_Sprites_15: 5749359252591703754
+      Zombie_Sprites_2: 4710965897951622760
+      Zombie_Sprites_3: -1523040524195882382
+      Zombie_Sprites_4: -995871349524559473
+      Zombie_Sprites_5: 5783587065766055120
+      Zombie_Sprites_6: -3280694739591820952
+      Zombie_Sprites_7: -7820991621646373841
+      Zombie_Sprites_8: 363448835147152490
+      Zombie_Sprites_9: 9060772195879733043
+  mipmapLimitGroupName:
+  pSDRemoveMatte: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

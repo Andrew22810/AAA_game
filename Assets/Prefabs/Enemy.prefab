@@ -88,6 +88,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7087593684424486832}
   - component: {fileID: 453703759959918619}
+  - component: {fileID: 9047243307826554604}
   m_Layer: 0
   m_Name: Visual
   m_TagString: Untagged
@@ -154,8 +155,8 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 0.7264151, g: 0, b: 0, a: 1}
+  m_Sprite: {fileID: 6344021546031627291, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -165,3 +166,36 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &9047243307826554604
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4744822758134250130}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cf8d28eda877be43aba485ccda1e7e3, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  idleSprites:
+  - {fileID: -4346688018490105336, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  - {fileID: 6344021546031627291, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  - {fileID: 4710965897951622760, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  - {fileID: -1523040524195882382, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  walkSprites:
+  - {fileID: -995871349524559473, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  - {fileID: 5783587065766055120, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  - {fileID: -3280694739591820952, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  - {fileID: -7820991621646373841, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  attackSprites:
+  - {fileID: 363448835147152490, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  - {fileID: 9060772195879733043, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  - {fileID: 5057760338662542516, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  - {fileID: -4990365956898851714, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  deathSprites:
+  - {fileID: -1671295749185187258, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  - {fileID: 4902071078566807346, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  - {fileID: -2162371937068690869, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  - {fileID: 5749359252591703754, guid: fc0e2574e7517ed4e9219059a4fe1eb6, type: 3}
+  attackDisplayDuration: 0.25
