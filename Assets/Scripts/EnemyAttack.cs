@@ -16,11 +16,14 @@ public class EnemyAttack : MonoBehaviour
     private float attackRange = 1f;
 
     private Health _health;
+    private CharacterVisualAnimation _visualAnimation;
     private float _attackTimer;
 
     private void Awake()
     {
         _health = GetComponent<Health>();
+        _visualAnimation =
+            GetComponentInChildren<CharacterVisualAnimation>();
     }
 
     private void Update()
@@ -45,6 +48,14 @@ public class EnemyAttack : MonoBehaviour
         if (distance > attackRange)
         {
             return;
+        }
+
+        Vector2 attackDirection =
+            (Vector2)target.transform.position - (Vector2)transform.position;
+
+        if (_visualAnimation != null)
+        {
+            _visualAnimation.PlayAttack(attackDirection);
         }
 
         target.TakeDamage(damage);

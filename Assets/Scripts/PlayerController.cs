@@ -11,6 +11,7 @@ public class PlayerController : MonoBehaviour
     private Rigidbody2D _rigidbody;
     private Health _health;
     private Vector2 _movementInput;
+    public Vector2 MovementInput => _movementInput;
 
     private void Awake()
     {

@@ -15,8 +15,12 @@ public class PlayerAttack : MonoBehaviour
     [SerializeField, Min(0)]
     private int experienceReward = 10;
 
+    [SerializeField, Min(0f)]
+    private float enemyDeathDisplayDuration = 0.5f;
+
     private Health _health;
     private Experience _experience;
+    private CharacterVisualAnimation _visualAnimation;
 
     public int KillCount { get; private set; }
     public float Damage => damage;
@@ -27,6 +31,8 @@ public class PlayerAttack : MonoBehaviour
     {
         _health = GetComponent<Health>();
         _experience = GetComponent<Experience>();
+        _visualAnimation =
+            GetComponentInChildren<CharacterVisualAnimation>();
     }
 
     private void Update()
@@ -57,6 +63,14 @@ public class PlayerAttack : MonoBehaviour
             return;
         }
 
+        Vector2 attackDirection =
+            (Vector2)target.transform.position - (Vector2)transform.position;
+
+        if (_visualAnimation != null)
+        {
+            _visualAnimation.PlayAttack(attackDirection);
+        }
+
         targetHealth.TakeDamage(damage);
         _attackTimer = attackInterval;
 
@@ -64,7 +78,8 @@ public class PlayerAttack : MonoBehaviour
         {
             KillCount++;
             _experience.AddExperience(experienceReward);
-            Destroy(target.gameObject);
+
+            Destroy(target.gameObject, enemyDeathDisplayDuration);
         }
     }
 
