@@ -32,7 +32,7 @@ public class HUDController : MonoBehaviour
         int minutes = (int)(gameManager.SurvivalTime / 60f);
         int seconds = (int)(gameManager.SurvivalTime % 60f);
 
-        Rect panelRect = new Rect(15f, 15f, 200f, 145f);
+        Rect panelRect = new Rect(15f, 15f, 180f, 200f);
 
         GUILayout.BeginArea(panelRect, GUI.skin.box);
 
@@ -63,6 +63,10 @@ public class HUDController : MonoBehaviour
 
         GUILayout.Label(
             $"Убийства: {_playerAttack.KillCount}"
+        );
+
+        GUILayout.Label(
+            $"Патроны: {_playerAttack.CurrentAmmo}"
         );
 
         GUILayout.EndArea();
