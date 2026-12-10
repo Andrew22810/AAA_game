@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: 25396c008fc15064ea50253f4c5aed57
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5871260285180813071
+    second: Strong_Zombie_0
+  - first:
+      213: -1840956003125259794
+    second: Strong_Zombie_1
+  - first:
+      213: -3532205047966161629
+    second: Strong_Zombie_2
+  - first:
+      213: -1501858026852438161
+    second: Strong_Zombie_3
+  - first:
+      213: -488363740664871437
+    second: Strong_Zombie_4
+  - first:
+      213: -1928231184748607569
+    second: Strong_Zombie_5
+  - first:
+      213: 8702450458137599071
+    second: Strong_Zombie_6
+  - first:
+      213: 3062619956708940556
+    second: Strong_Zombie_7
+  - first:
+      213: 2574877384362014775
+    second: Strong_Zombie_8
+  - first:
+      213: -3069249618962665626
+    second: Strong_Zombie_9
+  - first:
+      213: 3048449235963706573
+    second: Strong_Zombie_10
+  - first:
+      213: -5412209928402816477
+    second: Strong_Zombie_11
+  - first:
+      213: -292965471279984639
+    second: Strong_Zombie_12
+  - first:
+      213: -2372721059627818989
+    second: Strong_Zombie_13
+  - first:
+      213: -7855744241040952506
+    second: Strong_Zombie_14
+  - first:
+      213: 5255501286693750427
+    second: Strong_Zombie_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Strong_Zombie_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 471
+        width: 155
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f9f024f18ea7150800000000000000
+      internalID: 5871260285180813071
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strong_Zombie_1
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 471
+        width: 155
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1989ad44c9376e0800000000000000
+      internalID: -1840956003125259794
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strong_Zombie_2
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 471
+        width: 155
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325a22a29361bfec0800000000000000
+      internalID: -3532205047966161629
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strong_Zombie_3
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 471
+        width: 155
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f246ee414582be0800000000000000
+      internalID: -1501858026852438161
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strong_Zombie_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 316
+        width: 155
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f54d7ce3cbf839f0800000000000000
+      internalID: -488363740664871437
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strong_Zombie_5
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 316
+        width: 155
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa78a3424fb8d35e0800000000000000
+      internalID: -1928231184748607569
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strong_Zombie_6
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 316
+        width: 155
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c1ab8859055c870800000000000000
+      internalID: 8702450458137599071
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strong_Zombie_7
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 316
+        width: 155
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b98a9cf9c908a20800000000000000
+      internalID: 3062619956708940556
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strong_Zombie_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 155
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738b51bb65dcbb320800000000000000
+      internalID: 2574877384362014775
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strong_Zombie_9
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 161
+        width: 155
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f2abeabb5d765d0800000000000000
+      internalID: -3069249618962665626
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strong_Zombie_10
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 161
+        width: 155
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc7d61cd644e4a20800000000000000
+      internalID: 3048449235963706573
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strong_Zombie_11
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 161
+        width: 155
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32235b7ceb7f3e4b0800000000000000
+      internalID: -5412209928402816477
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strong_Zombie_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 155
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100d6e0c47d2febf0800000000000000
+      internalID: -292965471279984639
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strong_Zombie_13
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 6
+        width: 155
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310abc974c6621fd0800000000000000
+      internalID: -2372721059627818989
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strong_Zombie_14
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 6
+        width: 155
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643fe6afb3acaf290800000000000000
+      internalID: -7855744241040952506
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Strong_Zombie_15
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 6
+        width: 155
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b964dfd439a4fe840800000000000000
+      internalID: 5255501286693750427
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData:
+    physicsShape: []
+    bones: []
+    spriteID: ff0d4ce6229c3c940883cf90ba51c28f
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Strong_Zombie_0: 5871260285180813071
+      Strong_Zombie_1: -1840956003125259794
+      Strong_Zombie_10: 3048449235963706573
+      Strong_Zombie_11: -5412209928402816477
+      Strong_Zombie_12: -292965471279984639
+      Strong_Zombie_13: -2372721059627818989
+      Strong_Zombie_14: -7855744241040952506
+      Strong_Zombie_15: 5255501286693750427
+      Strong_Zombie_2: -3532205047966161629
+      Strong_Zombie_3: -1501858026852438161
+      Strong_Zombie_4: -488363740664871437
+      Strong_Zombie_5: -1928231184748607569
+      Strong_Zombie_6: 8702450458137599071
+      Strong_Zombie_7: 3062619956708940556
+      Strong_Zombie_8: 2574877384362014775
+      Strong_Zombie_9: -3069249618962665626
+  mipmapLimitGroupName:
+  pSDRemoveMatte: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

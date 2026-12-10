@@ -48,7 +48,7 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   target: {fileID: 0}
-  moveSpeed: 2
+  moveSpeed: 3
 --- !u!114 &5199127269069455246
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -75,7 +75,7 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   target: {fileID: 0}
-  damage: 5
+  damage: 4
   attackInterval: 1
   attackRange: 1
 --- !u!1 &4744822758134250130

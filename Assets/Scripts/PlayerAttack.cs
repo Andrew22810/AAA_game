@@ -21,6 +21,10 @@ public class PlayerAttack : MonoBehaviour
     [SerializeField]
     private BulletProjectile bulletPrefab;
 
+    [Header("Ammunition")]
+    [SerializeField, Min(0)]
+    private int startingAmmo = 10;
+
     private Health _health;
     private Experience _experience;
     private CharacterVisualAnimation _visualAnimation;
@@ -29,6 +33,7 @@ public class PlayerAttack : MonoBehaviour
 
     public int KillCount { get; private set; }
     public float Damage => damage;
+    public int CurrentAmmo { get; private set; }
 
     private void Awake()
     {
@@ -36,6 +41,13 @@ public class PlayerAttack : MonoBehaviour
         _experience = GetComponent<Experience>();
         _visualAnimation =
             GetComponentInChildren<CharacterVisualAnimation>();
+
+        CurrentAmmo = startingAmmo;
+    }
+
+    private void OnValidate()
+    {
+        startingAmmo = Mathf.Max(0, startingAmmo);
     }
 
     private void Update()
@@ -47,7 +59,7 @@ public class PlayerAttack : MonoBehaviour
 
         _attackTimer -= Time.deltaTime;
 
-        if (_attackTimer > 0f)
+        if (_attackTimer > 0f || CurrentAmmo <= 0)
         {
             return;
         }
@@ -98,6 +110,7 @@ public class PlayerAttack : MonoBehaviour
 
         bullet.Initialize(targetHealth, damage, this);
 
+        CurrentAmmo--;
         _attackTimer = attackInterval;
     }
 
@@ -155,6 +168,16 @@ public class PlayerAttack : MonoBehaviour
             targetHealth.gameObject,
             enemyDeathDisplayDuration
         );
+    }
+
+    public void AddAmmo(int amount)
+    {
+        if (amount <= 0)
+        {
+            return;
+        }
+
+        CurrentAmmo += amount;
     }
 
     public void IncreaseDamage(float amount)
