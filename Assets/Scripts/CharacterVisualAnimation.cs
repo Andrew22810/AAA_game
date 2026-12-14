@@ -20,6 +20,10 @@ public class CharacterVisualAnimation : MonoBehaviour
     [SerializeField]
     private Sprite[] deathSprites = new Sprite[4];
 
+    [Header("Player Weapon Sprites")]
+    [SerializeField]
+    private Sprite[] playerWeaponSprites = new Sprite[16];
+
     [Header("Bite Sprites")]
     [SerializeField]
     private Sprite[] biteUpSprites = new Sprite[4];
@@ -45,6 +49,7 @@ public class CharacterVisualAnimation : MonoBehaviour
 
     private SpriteRenderer _spriteRenderer;
     private PlayerController _playerController;
+    private WeaponInventory _weaponInventory;
     private EnemyMovement _enemyMovement;
     private Health _health;
 
@@ -67,8 +72,8 @@ public class CharacterVisualAnimation : MonoBehaviour
     private void Awake()
     {
         _spriteRenderer = GetComponent<SpriteRenderer>();
-
         _playerController = GetComponentInParent<PlayerController>();
+        _weaponInventory = GetComponentInParent<WeaponInventory>();
         _enemyMovement = GetComponentInParent<EnemyMovement>();
         _health = GetComponentInParent<Health>();
     }
@@ -325,6 +330,32 @@ public class CharacterVisualAnimation : MonoBehaviour
 
     private void SetSprite(Sprite[] sprites)
     {
+        if (_playerController != null &&
+            _weaponInventory != null &&
+            sprites != deathSprites)
+        {
+            int weaponSlot = _weaponInventory.SelectedSlot;
+
+            if (weaponSlot >= 1 &&
+                weaponSlot <= 4 &&
+                playerWeaponSprites != null &&
+                playerWeaponSprites.Length >= 16)
+            {
+                int spriteIndex =
+                    (weaponSlot - 1) * 4 + _directionIndex;
+
+                Sprite playerSprite = playerWeaponSprites[spriteIndex];
+
+                if (playerSprite != null &&
+                    _spriteRenderer.sprite != playerSprite)
+                {
+                    _spriteRenderer.sprite = playerSprite;
+                }
+
+                return;
+            }
+        }
+
         if (sprites == null || sprites.Length < 4)
         {
             return;

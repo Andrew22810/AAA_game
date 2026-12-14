@@ -10,6 +10,7 @@ public class EnemyMovement : MonoBehaviour
     private float moveSpeed = 2f;
 
     private Health _health;
+    private float _stunTimer;
 
     public Vector2 MovementDirection { get; private set; }
 
@@ -20,7 +21,20 @@ public class EnemyMovement : MonoBehaviour
 
     private void Update()
     {
-        if (_health.IsDead || target == null)
+        if (_health.IsDead)
+        {
+            MovementDirection = Vector2.zero;
+            return;
+        }
+
+        if (_stunTimer > 0f)
+        {
+            _stunTimer -= Time.deltaTime;
+            MovementDirection = Vector2.zero;
+            return;
+        }
+
+        if (target == null)
         {
             MovementDirection = Vector2.zero;
             return;
@@ -37,5 +51,16 @@ public class EnemyMovement : MonoBehaviour
     public void SetTarget(Transform newTarget)
     {
         target = newTarget;
+    }
+
+    public void Stun(float duration)
+    {
+        if (_health.IsDead || duration <= 0f)
+        {
+            return;
+        }
+
+        _stunTimer = Mathf.Max(_stunTimer, duration);
+        MovementDirection = Vector2.zero;
     }
 }
