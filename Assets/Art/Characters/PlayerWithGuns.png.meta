@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: a75bd9f77c7485d4c872b9dad11e23d5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4251117734178849309
+    second: IMG_5861-Photoroom_0
+  - first:
+      213: -8295129689720534337
+    second: IMG_5861-Photoroom_1
+  - first:
+      213: 2593754016290435208
+    second: IMG_5861-Photoroom_2
+  - first:
+      213: -4649589703210235314
+    second: IMG_5861-Photoroom_3
+  - first:
+      213: -5941466799113565275
+    second: IMG_5861-Photoroom_4
+  - first:
+      213: -4655664793793358392
+    second: IMG_5861-Photoroom_5
+  - first:
+      213: 6016761137301406994
+    second: IMG_5861-Photoroom_6
+  - first:
+      213: 6182959249686642616
+    second: IMG_5861-Photoroom_7
+  - first:
+      213: -878529537739440333
+    second: IMG_5861-Photoroom_8
+  - first:
+      213: -5284805329301456321
+    second: IMG_5861-Photoroom_9
+  - first:
+      213: -6946713687392211252
+    second: IMG_5861-Photoroom_10
+  - first:
+      213: 3076305451194107089
+    second: IMG_5861-Photoroom_11
+  - first:
+      213: 3157550136607997244
+    second: IMG_5861-Photoroom_12
+  - first:
+      213: -6822393219592179955
+    second: IMG_5861-Photoroom_13
+  - first:
+      213: -6136839849533728159
+    second: IMG_5861-Photoroom_14
+  - first:
+      213: -6144973861355156599
+    second: IMG_5861-Photoroom_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 75
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayerWithGuns_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 401
+        width: 75
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ace4010dfa552d7499067d3faab89b72
+      internalID: -1872630150
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerWithGuns_1
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 401
+        width: 80
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d586743c989887489536a31ceb89edb
+      internalID: 1203072469
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerWithGuns_2
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 401
+        width: 76
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 567e91a1de8b7274690fa30bf14019e2
+      internalID: 872070877
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerWithGuns_3
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 401
+        width: 76
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa5e3016a791f1344982a67559824a0a
+      internalID: -1730323448
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerWithGuns_4
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 276
+        width: 106
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95e510f2a690d214589ed09e8e61f5c2
+      internalID: 1511092102
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerWithGuns_5
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 276
+        width: 125
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79c21744502ebb646969f42db3063798
+      internalID: -764669189
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerWithGuns_6
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 275
+        width: 130
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80de394ad6b47354885b8ffc8c2f9c12
+      internalID: -144442371
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerWithGuns_7
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 278
+        width: 147
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15810c2e7ddec8943a17d040a8ab88c6
+      internalID: -427274265
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerWithGuns_8
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 155
+        width: 67
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74417778b005a494b88f9f4d5fef7f70
+      internalID: 163402218
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerWithGuns_9
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 153
+        width: 82
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 287cba4f68a04494c98e60e8cb6fcf1e
+      internalID: 1558314892
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerWithGuns_10
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 151
+        width: 92
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aff7bc29c766514f8711f8f41504a73
+      internalID: -477779890
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerWithGuns_11
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 155
+        width: 86
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f451a33e077511429e312177d1356aa
+      internalID: -318928618
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerWithGuns_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 31
+        width: 86
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0634aae2043c6f4ab67208734e2a824
+      internalID: -31392591
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerWithGuns_13
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 30
+        width: 100
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b95446ae061635428a7415137e3f788
+      internalID: 2142016762
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerWithGuns_14
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 31
+        width: 89
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 205dc5e2e4018744bb7ae6e6ec6c1f5d
+      internalID: 1691217597
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerWithGuns_15
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 31
+        width: 105
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb1225112ec3a3a49ab7c6d7796d7370
+      internalID: -1167407181
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData:
+    physicsShape: []
+    bones: []
+    spriteID: 8dc9b3bd39dd557409d9b36bac730065
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PlayerWithGuns_0: -1872630150
+      PlayerWithGuns_1: 1203072469
+      PlayerWithGuns_10: -477779890
+      PlayerWithGuns_11: -318928618
+      PlayerWithGuns_12: -31392591
+      PlayerWithGuns_13: 2142016762
+      PlayerWithGuns_14: 1691217597
+      PlayerWithGuns_15: -1167407181
+      PlayerWithGuns_2: 872070877
+      PlayerWithGuns_3: -1730323448
+      PlayerWithGuns_4: 1511092102
+      PlayerWithGuns_5: -764669189
+      PlayerWithGuns_6: -144442371
+      PlayerWithGuns_7: -427274265
+      PlayerWithGuns_8: 163402218
+      PlayerWithGuns_9: 1558314892
+  mipmapLimitGroupName:
+  pSDRemoveMatte: 0
+  userData:
+  assetBundleName:
+  assetBundleVariant:

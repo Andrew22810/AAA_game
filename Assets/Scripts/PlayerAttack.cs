@@ -1,6 +1,6 @@
 using UnityEngine;
 
-[RequireComponent(typeof(Health), typeof(Experience))]
+[RequireComponent(typeof(Health), typeof(Experience), typeof(WeaponInventory))]
 public class PlayerAttack : MonoBehaviour
 {
     [SerializeField, Min(0f)]
@@ -21,38 +21,35 @@ public class PlayerAttack : MonoBehaviour
     [SerializeField]
     private BulletProjectile bulletPrefab;
 
-    [Header("Ammunition")]
-    [SerializeField, Min(0)]
-    private int startingAmmo = 10;
-
     private Health _health;
     private Experience _experience;
+    private WeaponInventory _weaponInventory;
     private CharacterVisualAnimation _visualAnimation;
 
     private float _attackTimer;
 
     public int KillCount { get; private set; }
     public float Damage => damage;
-    public int CurrentAmmo { get; private set; }
+    public int CurrentAmmo => _weaponInventory.GetAmmo(1);
 
     private void Awake()
     {
         _health = GetComponent<Health>();
+        _weaponInventory = GetComponent<WeaponInventory>();
         _experience = GetComponent<Experience>();
         _visualAnimation =
             GetComponentInChildren<CharacterVisualAnimation>();
 
-        CurrentAmmo = startingAmmo;
-    }
-
-    private void OnValidate()
-    {
-        startingAmmo = Mathf.Max(0, startingAmmo);
     }
 
     private void Update()
     {
         if (_health.IsDead)
+        {
+            return;
+        }
+
+        if (_weaponInventory.SelectedSlot != 1)
         {
             return;
         }
@@ -102,6 +99,11 @@ public class PlayerAttack : MonoBehaviour
             transform.position +
             (Vector3)(attackDirection.normalized * 0.3f);
 
+        if (!_weaponInventory.TryUseAmmo(1))
+        {
+            return;
+        }
+
         BulletProjectile bullet = Instantiate(
             bulletPrefab,
             spawnPosition,
@@ -110,7 +112,6 @@ public class PlayerAttack : MonoBehaviour
 
         bullet.Initialize(targetHealth, damage, this);
 
-        CurrentAmmo--;
         _attackTimer = attackInterval;
     }
 
@@ -177,7 +178,7 @@ public class PlayerAttack : MonoBehaviour
             return;
         }
 
-        CurrentAmmo += amount;
+        _weaponInventory.AddAmmo(1, amount);
     }
 
     public void IncreaseDamage(float amount)
