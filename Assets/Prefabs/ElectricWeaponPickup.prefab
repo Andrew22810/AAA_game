@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 2045802017198753318}
   - component: {fileID: 6978765423443934007}
   - component: {fileID: 5642666931059351988}
+  - component: {fileID: 9137221011944944855}
   m_Layer: 0
   m_Name: ElectricWeaponPickup
   m_TagString: Untagged
@@ -138,3 +139,16 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   weaponSlot: 3
+--- !u!114 &9137221011944944855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2583991286178943154}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c39f6684b6b97240a2f5561700b6517, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  markerIcon: {fileID: 21300000, guid: 68a1e02a029508f4ead7b787dde83e9c, type: 3}

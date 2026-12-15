@@ -54,6 +54,8 @@ public class GameManager : MonoBehaviour
         }
 
         playerHealth.Died += HandlePlayerDied;
+
+        playerHealth.Damaged += HandlePlayerDamaged;
     }
 
     private void OnDestroy()
@@ -61,6 +63,8 @@ public class GameManager : MonoBehaviour
         if (playerHealth != null)
         {
             playerHealth.Died -= HandlePlayerDied;
+
+            playerHealth.Damaged -= HandlePlayerDamaged;
         }
 
         Time.timeScale = 1f;
@@ -123,6 +127,11 @@ public class GameManager : MonoBehaviour
     private void HandlePlayerDied(Health health)
     {
         SetState(GameState.GameOver);
+    }
+
+    private void HandlePlayerDamaged(Health health)
+    {
+        ShowDamageFlash();
     }
 
     private void SetState(GameState newState)

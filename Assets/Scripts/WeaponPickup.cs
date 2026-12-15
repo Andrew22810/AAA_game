@@ -21,7 +21,11 @@ public class WeaponPickup : MonoBehaviour
             return;
         }
 
-        if (!inventory.IsWeaponUnlocked(weaponSlot))
+        if (inventory.IsWeaponUnlocked(weaponSlot))
+        {
+            inventory.RefillWeapon(weaponSlot);
+        }
+        else
         {
             inventory.UnlockWeapon(weaponSlot);
         }
