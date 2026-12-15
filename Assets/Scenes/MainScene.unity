@@ -178,6 +178,7 @@ GameObject:
   - component: {fileID: 519420029}
   - component: {fileID: 519420030}
   - component: {fileID: 519420033}
+  - component: {fileID: 519420034}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -317,6 +318,22 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   target: {fileID: 1827404335}
   smoothSpeed: 5
+--- !u!114 &519420034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92d920a852282c449830197139781571, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  screenMargin: 55
+  markerSize: 64
+  iconSize: 36
+  arrowSize: 18
 --- !u!1 &553025859
 GameObject:
   m_ObjectHideFlags: 0
@@ -444,6 +461,102 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &854599233
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 854599235}
+  - component: {fileID: 854599234}
+  m_Layer: 0
+  m_Name: PudgeSpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &854599234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 854599233}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fb170828b3f23f4484c51b56aa62235, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  enemyPrefab: {fileID: 1970619172003285431, guid: cd555803d1a77a74a9a6b63aa0ae4c5a, type: 3}
+  player: {fileID: 1827404335}
+  spawnInterval: 25
+  spawnRadius: 7
+--- !u!4 &854599235
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 854599233}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 14.578186, y: 3.4781015, z: -0.2321613}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1011746506
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1011746508}
+  - component: {fileID: 1011746507}
+  m_Layer: 0
+  m_Name: ShrapnelZombieSpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1011746507
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1011746506}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fb170828b3f23f4484c51b56aa62235, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  enemyPrefab: {fileID: 1970619172003285431, guid: 0cbfc0702869a6d4d98db394a5444b37, type: 3}
+  player: {fileID: 1827404335}
+  spawnInterval: 7
+  spawnRadius: 7
+--- !u!4 &1011746508
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1011746506}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 14.578186, y: 3.4781015, z: -0.2321613}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1954,7 +2067,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 4399008195704707609, guid: 23ad05b20d6086f4d8e1f8ab1f941a14, type: 3}
+  m_Sprite: {fileID: -1872630150, guid: a75bd9f77c7485d4c872b9dad11e23d5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -12168,6 +12281,7 @@ GameObject:
   - component: {fileID: 1827404348}
   - component: {fileID: 1827404349}
   - component: {fileID: 1827404350}
+  - component: {fileID: 1827404351}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -12436,7 +12550,7 @@ MonoBehaviour:
   player: {fileID: 1827404335}
   spawnInterval: 30
   intervalVariation: 15
-  spawnRadius: 7
+  spawnRadius: 13
 --- !u!114 &1827404350
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12454,6 +12568,68 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 32c4ed0e70f9d8648bd1eb8dd7185851, type: 3}
   - {fileID: 21300000, guid: 68a1e02a029508f4ead7b787dde83e9c, type: 3}
   - {fileID: 21300000, guid: 57d0d40a7e8c5704188cc53fe626a52c, type: 3}
+--- !u!114 &1827404351
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1827404334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f973ea53da9219b4c8e1daca23a98c11, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  stopDistance: 0.9
+  stunDuration: 1
+--- !u!1 &1834180167
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1834180169}
+  - component: {fileID: 1834180168}
+  m_Layer: 0
+  m_Name: BloatedZombieSpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1834180168
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1834180167}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fb170828b3f23f4484c51b56aa62235, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  enemyPrefab: {fileID: 1970619172003285431, guid: 5e40e6dc956692d42a6d1fbbe6911536, type: 3}
+  player: {fileID: 1827404335}
+  spawnInterval: 15
+  spawnRadius: 7
+--- !u!4 &1834180169
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1834180167}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 14.578186, y: 3.4781015, z: -0.2321613}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2050838436
 GameObject:
   m_ObjectHideFlags: 0
@@ -12502,7 +12678,7 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   enemyPrefab: {fileID: 1970619172003285431, guid: dc482112966b20e44a184796a985b896, type: 3}
   player: {fileID: 1827404335}
-  spawnInterval: 3
+  spawnInterval: 4
   spawnRadius: 7
 --- !u!114 &2050838439
 MonoBehaviour:
@@ -12524,7 +12700,7 @@ MonoBehaviour:
   player: {fileID: 1827404335}
   spawnInterval: 10
   intervalVariation: 5
-  spawnRadius: 5
+  spawnRadius: 12
 --- !u!114 &2050838440
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12539,7 +12715,7 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   strongEnemyPrefab: {fileID: 1970619172003285431, guid: ea16a307201078e43b1427f862861ff7, type: 3}
   player: {fileID: 1827404335}
-  spawnInterval: 25
+  spawnInterval: 60
   spawnRadius: 7
 --- !u!1001 &3331173029573881258
 PrefabInstance:
@@ -12726,3 +12902,6 @@ SceneRoots:
   - {fileID: 4042141236332490601}
   - {fileID: 3331173029573881258}
   - {fileID: 6279882700049389339}
+  - {fileID: 1011746508}
+  - {fileID: 1834180169}
+  - {fileID: 854599235}

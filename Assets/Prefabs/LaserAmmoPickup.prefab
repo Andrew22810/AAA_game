@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 611615941713535956}
   - component: {fileID: 6970462306001173166}
   - component: {fileID: 3083602593584344374}
+  - component: {fileID: 4046235465268236619}
   m_Layer: 0
   m_Name: LaserAmmoPickup
   m_TagString: Untagged
@@ -139,3 +140,16 @@ MonoBehaviour:
   m_EditorClassIdentifier:
   weaponSlot: 4
   ammoAmount: 4
+--- !u!114 &4046235465268236619
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8477705876989058736}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c39f6684b6b97240a2f5561700b6517, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  markerIcon: {fileID: -3922724965453388719, guid: efe254faa72e86340b110cd4c0cdcf07, type: 3}

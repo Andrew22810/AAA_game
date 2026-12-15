@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 5732675148802097458}
   - component: {fileID: 806764164754121360}
   - component: {fileID: 8824580149850192905}
+  - component: {fileID: 1159031857479386732}
   m_Layer: 0
   m_Name: LaserRiflePickup
   m_TagString: Untagged
@@ -138,3 +139,16 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   weaponSlot: 4
+--- !u!114 &1159031857479386732
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2871969362793243365}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c39f6684b6b97240a2f5561700b6517, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  markerIcon: {fileID: 21300000, guid: 57d0d40a7e8c5704188cc53fe626a52c, type: 3}

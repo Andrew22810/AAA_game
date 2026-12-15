@@ -107,6 +107,16 @@ public class WeaponInventory : MonoBehaviour
         TrySelectWeapon(slotNumber);
     }
 
+    public void RefillWeapon(int slotNumber)
+    {
+        if (!IsWeaponUnlocked(slotNumber))
+        {
+            return;
+        }
+
+        AddAmmo(slotNumber, GetStartingAmmo(slotNumber));
+    }
+
     public int GetAmmo(int slotNumber)
     {
         if (slotNumber < 1 || slotNumber > WeaponSlotCount)

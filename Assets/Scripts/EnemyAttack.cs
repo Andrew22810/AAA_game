@@ -123,4 +123,9 @@ public class EnemyAttack : MonoBehaviour
     {
         target = newTarget;
     }
+
+    public void AttackNow()
+    {
+         _attackTimer = 0f;
+    }
 }

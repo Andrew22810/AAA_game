@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7023409487138857262}
   - component: {fileID: 4596425636162899352}
   - component: {fileID: 9180766242058068179}
+  - component: {fileID: 5130852594623666448}
   m_Layer: 0
   m_Name: RocketLauncherPickup
   m_TagString: Untagged
@@ -138,3 +139,16 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier:
   weaponSlot: 2
+--- !u!114 &5130852594623666448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4804570165244897575}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c39f6684b6b97240a2f5561700b6517, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  markerIcon: {fileID: 21300000, guid: 32c4ed0e70f9d8648bd1eb8dd7185851, type: 3}
